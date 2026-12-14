@@ -28,7 +28,7 @@ print(fruits)
 # 4. names = ("Alice", "Bob", "Charlie", "David") Reverse the order of elements using sort method.
 names = ("Alice", "Bob", "Charlie", "David")
 names = list(names)
-names.reverse()
+names.sort(reverse=True)
 names = tuple(names)
 print(names)
 
