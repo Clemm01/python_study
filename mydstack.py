@@ -21,3 +21,9 @@ print(my_ds)
 # 6. Change the name “John” to “Jane” . 
 my_ds[5] = (76, "Jane")
 print(my_ds)
+
+# alt by converting tuple to list and then changing the value and converting back to tuple
+my_ds[5] = list(my_ds[5])
+my_ds[5][1] = "Jane"
+my_ds[5] = tuple(my_ds[5])
+print(my_ds)
